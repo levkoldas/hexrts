@@ -1,0 +1,40 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-server/
+.vite/
+coverage/
+shots/
+*.log
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Local design tooling
+/.impeccable/
+
+# Local agent-harness installs
+.agent/
+.agents/
+.claude/
+.codex/
+.dsh/
+.gemini/
+.omp/
+.opencode/
+
+# TypeScript incremental state and patch leftovers
+*.tsbuildinfo
+*.orig
+*.rej
+
+# OS and editor detritus
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+*.swp
+*.swo
+*~

@@ -1,0 +1,45 @@
+{
+  "name": "hexrts",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "VECTOR HEX — a deterministic 3D hex-grid near-future RTS for the web",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run typecheck && vite build && tsx scripts/precompress.ts && tsx scripts/build-server.ts",
+    "preview": "vite preview",
+    "server": "tsx server/index.ts",
+    "start": "node dist-server/index.js",
+    "bench:sim": "tsx scripts/sim-benchmark.ts",
+    "bench:profile": "tsx scripts/profile-sim.ts",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint .",
+    "typecheck": "node node_modules/typescript-native/bin/tsc --noEmit",
+    "typecheck:test": "node node_modules/typescript-native/bin/tsc --noEmit -p tsconfig.test.json",
+    "check": "npm run typecheck && npm run typecheck:test && npm run lint"
+  },
+  "dependencies": {
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@types/three": "^0.187.0",
+    "@types/ws": "^8.18.2",
+    "@vitest/coverage-v8": "^5.1.2",
+    "@webgpu/types": "^0.1.74",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
+    "happy-dom": "^21.0.4",
+    "three": "^0.187.0",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "typescript-native": "npm:typescript@~7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": "^22.13.0 || ^24.0.0 || >=26.0.0"
+  }
+}
